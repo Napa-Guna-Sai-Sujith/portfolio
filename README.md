@@ -39,18 +39,32 @@ Here is a summary of the projects showcased in this portfolio. You can view the 
 ### 🌟 Featured Highlights
 *   **QuantumCare AI — Precision Medicine & Quantum Treatment Dashboard** | [Live Demo](https://ai-treatement.vercel.app/) • [GitHub](https://github.com/Napa-Guna-Sai-Sujith/ai-treatement)
     *   *Enterprise-grade precision oncology platform integrating AI biomarker patient stratification with quantum optimization algorithms (VQE/QAOA) and cloud Neon PostgreSQL.*
-*   **HumanDoc — AI Document Rewrite Platform** | [Live Demo](https://humandoc.vercel.app/)
-    *   *AI-powered document rewriting platform that naturalizes text to sound human-written while preserving exact layout, formatting, fonts, and page geometry across PDF, DOCX, PPTX, and Markdown.*
-*   **Little Ray Interio — Premium Home Interior Platform** | [Live Demo](https://littleray.vercel.app/)
-    *   *End-to-end home interior design and execution platform tailored for South Indian homes, featuring real-time state-level service maps and warranty dashboards.*
 *   **ChainMed — Blockchain Drug Traceability Platform** | [Live Demo](https://pro1-g6ve.vercel.app/)
     *   *A secure blockchain-based drug traceability platform designed to verify supply chain authenticity and prevent counterfeit pharmaceuticals.*
+*   **HumanDoc — AI Document Rewrite Platform** | [Live Demo](https://humandoc.vercel.app/)
+    *   *AI-powered document rewriting platform that naturalizes text to sound human-written while preserving exact layout, formatting, fonts, and page geometry across PDF, DOCX, PPTX, and Markdown.*
+*   **LensGuard AI — On-Device Camera Health Monitor** | [Live Demo](https://lensguard-ai.vercel.app/)
+    *   *Real-time, on-device camera lens health monitor detecting smudges, dust, moisture, blockage, low light and blur entirely in the browser using Computer Vision.*
+*   **Verity AI — Multilingual Digital Trust Platform** | [Live Demo](https://verify-ai-wine.vercel.app/)
+    *   *Multilingual digital trust and AI fact-checking platform for identifying, understanding, and responding to misinformation and deepfakes across regional languages.*
+*   **FedHealth AI — Privacy-Preserving Disease Risk Prediction** | [Live Demo](https://federated-health-gpxs.vercel.app/)
+    *   *Decentralized privacy-preserving healthcare framework for disease risk prediction powered by Federated Learning neural networks.*
+*   **Little Ray Interio — Premium Home Interior Platform** | [Live Demo](https://littleray.vercel.app/)
+    *   *End-to-end home interior design and execution platform tailored for South Indian homes, featuring real-time state-level service maps and warranty dashboards.*
+*   **DeepFake Shield — Audio & Video Detection** | [Live Demo](https://deep-fake-detector-virid.vercel.app/)
+    *   *A multi-modal dashboard designed to detect audio and video deepfakes.* *(Frontend only)*
 *   **PayMock — Developer Payment Gateway** | [Live Demo](https://mockpayment.vercel.app/)
     *   *A mock payment gateway designed to let developers test checkout integrations safely in their college projects without spending real money.* *(Frontend only)*
 *   **AuraLuxe — E-Commerce & Dashboard** | [Live Demo](https://auraluxe-indol.vercel.app/)
     *   *Premium storefront featuring customized fashion displays and an executive admin dashboard layout.* *(Frontend only)*
-*   **DeepFake Shield — Audio & Video Detection** | [Live Demo](https://deep-fake-detector-virid.vercel.app/)
-    *   *A multi-modal dashboard designed to detect audio and video deepfakes.* *(Frontend only)*
+*   **VS Developers — Plotted Developments Portal** | [Live Demo](https://vs-developers-one.vercel.app/)
+    *   *Real estate and plotted development discovery platform for Bengaluru East across 110+ acres.*
+*   **Secure QR Authentication — Cryptographic CNS System** | [Live Demo](https://qr-scanner-swart-nine.vercel.app/)
+    *   *Cryptographic challenge-response QR code verification and authentication system.*
+*   **Resume Builder Website** | [Live Demo](https://resume-beryl-gamma.vercel.app/)
+    *   *A user-friendly resume builder tool that helps create professional resumes with modern templates and easy customization.*
+*   **Carrom Board Game** | [Play Game](https://carrom-umber.vercel.app/)
+    *   *A digital multiplayer carrom board simulation with smooth physics.*
 
 ### 🎮 Games & Systems
 *   **8-Ball Pool** | [Play Game](https://napa-guna-sai-sujith.github.io/8-ball-pool/)
