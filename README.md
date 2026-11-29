@@ -37,6 +37,8 @@ I am a Computer Science Engineering student passionate about bridging the gap be
 Here is a summary of the projects showcased in this portfolio. You can view the live projects by clicking the links.
 
 ### 🌟 Featured Highlights
+*   **QuantumCare AI — Precision Medicine & Quantum Treatment Dashboard** | [Live Demo](https://ai-treatement.vercel.app/) • [GitHub](https://github.com/Napa-Guna-Sai-Sujith/ai-treatement)
+    *   *Enterprise-grade precision oncology platform integrating AI biomarker patient stratification with quantum optimization algorithms (VQE/QAOA) and cloud Neon PostgreSQL.*
 *   **HumanDoc — AI Document Rewrite Platform** | [Live Demo](https://humandoc.vercel.app/)
     *   *AI-powered document rewriting platform that naturalizes text to sound human-written while preserving exact layout, formatting, fonts, and page geometry across PDF, DOCX, PPTX, and Markdown.*
 *   **Little Ray Interio — Premium Home Interior Platform** | [Live Demo](https://littleray.vercel.app/)
