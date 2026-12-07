@@ -39,6 +39,8 @@ Here is a summary of the projects showcased in this portfolio. You can view the 
 ### 🌟 Featured Highlights
 *   **QuantumCare AI — Precision Medicine & Quantum Treatment Dashboard** | [Live Demo](https://ai-treatement.vercel.app/) • [GitHub](https://github.com/Napa-Guna-Sai-Sujith/ai-treatement)
     *   *Enterprise-grade precision oncology platform integrating AI biomarker patient stratification with quantum optimization algorithms (VQE/QAOA) and cloud Neon PostgreSQL.*
+*   **AI-IDS — Real-Time AI-Driven Intrusion Detection System** | [Live Demo](https://ai-ids-xi.vercel.app/) • [GitHub](https://github.com/Napa-Guna-Sai-Sujith/ai-ids)
+    *   *Hybrid Deep Learning (CNN-LSTM), gradient boosted ensemble, and autoencoder anomaly detection framework for next-generation Security Operations Centers.*
 *   **ChainMed — Blockchain Drug Traceability Platform** | [Live Demo](https://pro1-g6ve.vercel.app/)
     *   *A secure blockchain-based drug traceability platform designed to verify supply chain authenticity and prevent counterfeit pharmaceuticals.*
 *   **HumanDoc — AI Document Rewrite Platform** | [Live Demo](https://humandoc.vercel.app/)
